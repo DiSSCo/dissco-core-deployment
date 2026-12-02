@@ -7,9 +7,7 @@ metadata:
     rabbitmq.com/topology-allowed-namespaces: "machine-annotation-services"
 spec:
   replicas: 3
-  # Upgrade path (one step per push, wait for 3/3 Ready): 4.2.9 (old operator) -> enable feature flags
-  # rabbitmq_4.2.0 + khepri_db -> operators 2.23.3/1.20.6 -> 4.4.1-management
-  image: rabbitmq:4.2.9-management
+  image: rabbitmq:4.4.1-management
   resources:
     requests:
       memory: 4Gi
@@ -24,7 +22,6 @@ spec:
       - rabbitmq_top
     additionalConfig: |
       vm_memory_high_watermark.absolute = 4Gi
-      cluster_partition_handling = pause_minority
       quorum_queue.continuous_membership_reconciliation.enabled = true
       cluster_formation.target_cluster_size_hint = 3
   persistence:
