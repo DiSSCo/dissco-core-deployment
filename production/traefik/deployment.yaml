@@ -97,7 +97,6 @@ spec:
       automountServiceAccountToken: true
       containers:
         - name: traefik
-          # Keep production/traefik/crd.yaml on the same version (reference/dynamic-configuration/kubernetes-crd-definition-v1.yml)
           image: traefik:v3.7.19
           resources:
             requests:
