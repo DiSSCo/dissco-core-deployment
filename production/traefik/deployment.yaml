@@ -97,7 +97,7 @@ spec:
       automountServiceAccountToken: true
       containers:
         - name: traefik
-          image: traefik:v3.4
+          image: traefik:v3.7.19
           resources:
             requests:
               memory: "500Mi"
