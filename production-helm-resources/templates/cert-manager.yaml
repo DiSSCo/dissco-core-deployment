@@ -8,7 +8,7 @@ spec:
   source:
     chart: cert-manager
     repoURL: https://charts.jetstack.io
-    targetRevision: v1.18.6
+    targetRevision: v1.19.6
     helm:
       releaseName: cert-manager
       values: |
