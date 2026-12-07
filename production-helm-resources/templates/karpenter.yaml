@@ -8,7 +8,7 @@ spec:
   source:
     chart: karpenter
     repoURL: public.ecr.aws/karpenter
-    targetRevision: 1.0.8
+    targetRevision: 1.15.2
     helm:
       releaseName: karpenter
       values: |
@@ -26,9 +26,6 @@ spec:
               cpu: 1
               memory: 1Gi
         dnsPolicy: ClusterFirst
-        webhook:
-          enabled: true
-          port: 8443
   destination:
     server: "https://kubernetes.default.svc"
     namespace: karpenter
