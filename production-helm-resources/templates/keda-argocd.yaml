@@ -8,9 +8,13 @@ spec:
   source:
     chart: keda
     repoURL: https://kedacore.github.io/charts
-    targetRevision: 2.16.0
+    targetRevision: 2.21.1
     helm:
       releaseName: keda
+      values: |
+        crds:
+          additionalAnnotations:
+            argocd.argoproj.io/sync-options: Replace=true
   destination:
     server: "https://kubernetes.default.svc"
     namespace: keda
