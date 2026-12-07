@@ -8,12 +8,13 @@ spec:
   source:
     chart: cert-manager
     repoURL: https://charts.jetstack.io
-    targetRevision: v1.16.2
+    targetRevision: v1.17.4
     helm:
       releaseName: cert-manager
       values: |
         crds:
           enabled: true
+          keep: true
   destination:
     server: "https://kubernetes.default.svc"
     namespace: cert-manager
