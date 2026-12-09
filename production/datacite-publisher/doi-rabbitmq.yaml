@@ -55,7 +55,7 @@ metadata:
   name: specimen-doi-dlq-policy # name of this custom resource
   namespace: rabbitmq
 spec:
-  name: media-doi-dlq-policy
+  name: specimen-doi-dlq-policy
   pattern: "specimen-doi-queue"
   applyTo: "queues"
   definition:
