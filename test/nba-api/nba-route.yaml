@@ -25,3 +25,22 @@ spec:
         - name: nba-api-service
           namespace: nba
           port: 8080
+      middlewares:
+        - name: nba-cors-headers
+---
+apiVersion: traefik.io/v1alpha1
+kind: Middleware
+metadata:
+  name: nba-cors-headers
+  namespace: nba
+spec:
+  headers:
+    accessControlAllowMethods:
+      - "GET"
+      - "POST"
+    accessControlAllowHeaders:
+      - "*"
+    accessControlAllowOriginList:
+      - "https://bioportal.dryrun.link"
+    accessControlMaxAge: 100
+    addVaryHeader: true
