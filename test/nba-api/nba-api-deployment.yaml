@@ -39,6 +39,24 @@ spec:
                 secretKeyRef:
                   name: nba-secrets
                   key: elastic-password
+            - name: github.endpoint
+              value: "https://api.github.com"
+            - name: s3.curated-bucket-name
+              value: "biocloud-core-development-curated"
+            - name: s3.bucket-prefix
+              value: "nba"
+            - name: s3.region
+              value: "eu-west-1"
+            - name: s3.access-key
+              valueFrom:
+                secretKeyRef:
+                  name: nba-secrets
+                  key: s3-access-key
+            - name: s3.access-key-secret
+              valueFrom:
+                secretKeyRef:
+                  name: nba-secrets
+                  key: s3-access-key-secret
           resources:
             requests:
               memory: "500Mi"
