@@ -52,7 +52,7 @@ spec:
                 secretKeyRef:
                   name: nba-secrets
                   key: s3-access-key
-            - name: s3.access-key-secret
+            - name: s3.access-secret
               valueFrom:
                 secretKeyRef:
                   name: nba-secrets
