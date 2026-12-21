@@ -35,6 +35,8 @@ DEFAULT_EXCLUDE_DIRECTORIES = [
     "mas_inspector",
     "open-telemetry",
     "flyway",
+    "nba-api",
+    "nba-pipelines"
 ]
 
 
