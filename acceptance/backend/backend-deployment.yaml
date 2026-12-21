@@ -20,7 +20,7 @@ spec:
       automountServiceAccountToken: true
       containers:
         - name: dissco-backend
-          image: public.ecr.aws/dissco/dissco-core-backend:sha-4349211   # Aug-05-2026
+          image: public.ecr.aws/dissco/dissco-core-backend:sha-f974329   # Dec-21-2026
           imagePullPolicy: Always
           ports:
             - containerPort: 80
