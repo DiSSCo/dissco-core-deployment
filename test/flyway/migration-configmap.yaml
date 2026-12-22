@@ -6,6 +6,6 @@ metadata:
   annotations:
     argocd.argoproj.io/hook: PreSync
 data:
-  V1_4_0__add_translator_report_column.sql: |
-    ALTER TABLE translator_job_record
-    ADD report jsonb;
+  V1_4_1__add_media_url_index.sql: |
+    CREATE INDEX CONCURRENTLY IF NOT EXISTS digital_media_object_media_url_idx
+        ON digital_media_object (media_url);
